@@ -1,0 +1,78 @@
+body {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: linear-gradient(to right, #ffecd2, #fcb69f);
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  color: #ff4081;
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+.game-container {
+  background: #fff3e0;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  display: inline-block;
+}
+
+.input-box {
+  margin: 10px;
+}
+
+input {
+  padding: 10px;
+  border: 2px solid #ff4081;
+  border-radius: 10px;
+  font-size: 1em;
+  width: 200px;
+}
+
+#timer, #letter, #score {
+  font-size: 2em;
+  margin: 15px 0;
+  font-weight: bold;
+}
+
+#timer { color: #ff5722; }
+#letter { color: #3f51b5; }
+#score { color: #009688; }
+
+button {
+  background: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 1.2em;
+  cursor: pointer;
+  margin: 5px;
+}
+
+button:hover {
+  background: #388e3c;
+}
+#leaderboard {
+  margin: 20px auto;
+  background: #ffe0b2;
+  border-radius: 10px;
+  padding: 10px;
+  width: 300px;
+}
+
+#leaderboard h2 {
+  color: #d84315;
+}
+
+#playersList {
+  list-style: none;
+  padding: 0;
+}
+
+#playersList li {
+  font-size: 1.2em;
+  margin: 5px 0;
+}

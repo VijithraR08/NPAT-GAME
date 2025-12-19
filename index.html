@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Name Place Animal Thing Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎲 Name Place Animal Thing 🎲</h1>
+
+  <!-- Player setup -->
+  <div class="setup">
+    <input type="text" id="playerName" placeholder="Enter Player Name">
+    <button onclick="addPlayer()">Add Player</button>
+  </div>
+
+  <!-- Leaderboard -->
+  <div id="leaderboard">
+    <h2>🏆 Leaderboard</h2>
+    <ul id="playersList"></ul>
+  </div>
+
+  <!-- Game area -->
+  <div class="game-container">
+    <div id="letter">Letter: ?</div>
+    <div id="timer">Time: 30</div>
+    <div id="score">Score: 0</div>
+    <div id="message"></div>
+
+    <div class="input-box">
+      <input type="text" id="name" placeholder="Enter a Name">
+    </div>
+    <div class="input-box">
+      <input type="text" id="place" placeholder="Enter a Place">
+    </div>
+    <div class="input-box">
+      <input type="text" id="animal" placeholder="Enter an Animal">
+    </div>
+    <div class="input-box">
+      <input type="text" id="thing" placeholder="Enter a Thing">
+    </div>
+
+    <button onclick="startGame()">Start Game</button>
+    <button onclick="submitAnswers()">Submit</button>
+    <button onclick="nextRound()">Next Round</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
